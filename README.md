@@ -4,7 +4,7 @@
   <p><strong>Wisp v1.2 (TCP) for Cloudflare Workers, in Rust</strong></p>
 </div>
 
----
+---abrargoat
 
 **wisp-rs** is a [Wisp v1.2](https://github.com/MercuryWorkshop/wisp-protocol) server (by `@ading2210`)
 that runs as a Cloudflare Worker. It carries many TCP streams over one `wss://` WebSocket, for clients such
